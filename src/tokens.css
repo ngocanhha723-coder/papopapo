@@ -1,0 +1,30 @@
+:root {
+  --color-paper: #fff6fa;
+  --color-panel: #f7e7f2;
+  --color-ink: #422741;
+  --color-muted: #70526c;
+  --color-plum: #512f54;
+  --color-plum-ink: #fff4fa;
+  --color-plum-muted: #f4d8eb;
+  --color-plum-rule: #ae80a7;
+  --color-accent: #873f6e;
+  --color-accent-ink: #fff4fa;
+  --color-focus: #803463;
+  --color-rule: #d7b3cd;
+  --color-clear: transparent;
+  --color-lilac: #eee0ff;
+  --color-rose: #f8cade;
+  --color-champagne: #ffecd2;
+  --color-ice: #e4edff;
+  --color-shine: #fffaf4d9;
+  --color-glass: #fff9fbe8;
+  --color-cast: #81457b29;
+  --pearl-gradient: linear-gradient(120deg, var(--color-champagne), var(--color-rose) 30%, var(--color-lilac) 62%, var(--color-ice) 86%, var(--color-champagne));
+  --font-body: 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+  --font-display: 'Cormorant Garamond', 'Noto Serif KR', Batang, serif;
+  --content-width: 1240px;
+  --gutter: clamp(24px, 5vw, 80px);
+  --gap: clamp(24px, 4vw, 56px);
+  --panel-radius: 24px;
+  --control-radius: 999px;
+}
